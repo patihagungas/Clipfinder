@@ -1,0 +1,21 @@
+# Environment / secrets
+.env
+
+# Generated output files
+clips_results_*.md
+*.mp4
+*.mkv
+*.webm
+
+# Junk
+nul
+
+# Claude internal
+.sixth/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
